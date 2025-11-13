@@ -1,0 +1,13 @@
+{
+  "source_path": "/mnt/data/customer_updates/",
+  "target_path": "/mnt/data/customer_master/",
+  "sql_server_connection": {
+    "server": "your_server",
+    "database": "CDC_Demo",
+    "username": "your_user",
+    "password": "your_password"
+  },
+  "email": {
+    "to": ["recipient@example.com"]
+  }
+}
